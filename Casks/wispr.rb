@@ -1,8 +1,8 @@
 cask "wispr" do
-  version "1.21.1"
-  sha256 "44318e17ad09f5b02894351ff99747b092a1e3ab45e4925e9bd80e2a96fb00d4"
+  version "1.22.0"
+  sha256 "6fb28bdca53c19c901bea66c21e4880a4c9259c84a08decca2867163280d7d4b"
 
-  url "https://github.com/sebsto/wispr/releases/download/v1.21.1/wispr-1.21.1.zip"
+  url "https://github.com/sebsto/wispr/releases/download/v1.22.0/wispr-1.22.0.zip"
   name "Wispr"
   desc "Local speech-to-text transcription powered by OpenAI Whisper"
   homepage "https://github.com/sebsto/wispr"
